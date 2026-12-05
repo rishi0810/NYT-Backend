@@ -1,10 +1,12 @@
 {
   "answer": [
-    "CAPTION",
-    "FRAME",
-    "ILLUSTRATION",
-    "PANELS",
-    "SPLASH"
+    "DUMP",
+    "FIRE",
+    "FOOD",
+    "GARBAGE",
+    "PANEL",
+    "PICKUP",
+    "SEMI"
   ],
-  "spangram": "GRAPHICNOVEL"
+  "spangram": "KEEPONTRUCKING"
 }
