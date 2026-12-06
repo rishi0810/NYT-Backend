@@ -1,12 +1,10 @@
 {
   "answer": [
-    "DUMP",
-    "FIRE",
-    "FOOD",
-    "GARBAGE",
-    "PANEL",
-    "PICKUP",
-    "SEMI"
+    "ADVANCE",
+    "ELEVATE",
+    "LIFT",
+    "PROMOTE",
+    "RECOMMEND"
   ],
-  "spangram": "KEEPONTRUCKING"
+  "spangram": "UPWARDMOBILITY"
 }

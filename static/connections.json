@@ -1,35 +1,35 @@
 {
   "answer": [
     {
-      "ADD PROTECTIVE MATERIAL TO": [
-        "CUSHION",
-        "INSULATE",
-        "LINE",
-        "PAD"
+      "WRITTEN MESSAGE": [
+        "COMMUNICATION",
+        "DISPATCH",
+        "LETTER",
+        "MISSIVE"
       ]
     },
     {
-      "WAYS TO BRUSQUELY ADDRESS A STRANGER": [
-        "BUB",
-        "BUSTER",
-        "JACK",
-        "MAC"
+      "IDENTIFYING TRAIT": [
+        "CALLING CARD",
+        "HALLMARK",
+        "SIGNATURE",
+        "STAMP"
       ]
     },
     {
-      "SPACESHIP FEATURES": [
-        "AIRLOCK",
-        "COCKPIT",
-        "POD",
-        "THRUSTER"
+      "PLACES TO GET THE TEA": [
+        "GRAPEVINE",
+        "TABLOID",
+        "TEAPOT",
+        "WATER COOLER"
       ]
     },
     {
-      "WHAT \"MOBILE\" MIGHT REFER TO": [
-        "ALABAMA CITY",
-        "CALDER SCULPTURE",
-        "PHONE",
-        "PORTABLE"
+      "STREET ___": [
+        "ADDRESS",
+        "FIGHTER",
+        "LEGAL",
+        "SMARTS"
       ]
     }
   ]
