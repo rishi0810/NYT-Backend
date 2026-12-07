@@ -1,57 +1,50 @@
 {
   "answer": {
-    "displayWeekday": "Sunday",
-    "displayDate": "December 6, 2026",
-    "printDate": "2026-12-06",
-    "centerLetter": "u",
+    "displayWeekday": "Monday",
+    "displayDate": "December 7, 2026",
+    "printDate": "2026-12-07",
+    "centerLetter": "y",
     "outerLetters": [
       "a",
-      "d",
       "m",
+      "n",
       "o",
-      "p",
-      "r"
+      "t",
+      "x"
     ],
     "validLetters": [
-      "u",
+      "y",
       "a",
-      "d",
       "m",
+      "n",
       "o",
-      "p",
-      "r"
+      "t",
+      "x"
     ],
     "pangrams": [
-      "pompadour"
+      "taxonomy"
     ],
     "answers": [
-      "pompadour",
-      "amour",
-      "arum",
-      "aura",
-      "aurora",
-      "dour",
-      "drum",
-      "dumdum",
-      "dump",
-      "durum",
-      "maraud",
-      "mudroom",
-      "murmur",
-      "muumuu",
-      "paramour",
-      "pour",
-      "proud",
-      "puma",
-      "pump",
-      "pupa",
-      "purr",
-      "rumor",
-      "rump",
-      "updo",
-      "uproar"
+      "taxonomy",
+      "anatomy",
+      "annoy",
+      "antonym",
+      "antonymy",
+      "many",
+      "mayo",
+      "mommy",
+      "mononym",
+      "monotony",
+      "moony",
+      "myna",
+      "nanny",
+      "natty",
+      "oaty",
+      "onyx",
+      "tatty",
+      "tony"
     ],
-    "id": 24192,
+    "id": 23572,
     "freeExpiration": 0,
     "editor": "Sam Ezersky"
   }
