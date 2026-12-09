@@ -1,35 +1,35 @@
 {
   "answer": [
     {
-      "EXTEND WITH EFFORT": [
-        "CRANE",
-        "REACH",
-        "STRAIN",
-        "STRETCH"
+      "GLIMPSE": [
+        "GANDER",
+        "GLANCE",
+        "LOOK",
+        "PEEP"
       ]
     },
     {
-      "THINGS WITH NUMBERED BUTTONS": [
-        "ATM",
-        "CALCULATOR",
-        "ELEVATOR",
-        "TELEPHONE"
+      "SCUBA GEAR": [
+        "FINS",
+        "MASK",
+        "REGULATOR",
+        "TANK"
       ]
     },
     {
-      "COFFEE-MAKING VERBS": [
-        "BREW",
-        "GRIND",
-        "MEASURE",
-        "POUR"
+      "ZODIAC SYMBOLS": [
+        "BULL",
+        "LION",
+        "RAM",
+        "SCALES"
       ]
     },
     {
-      "STARTING WITH TABLEWARE": [
-        "CUPID",
-        "FORKLIFT",
-        "PLATEAU",
-        "SPOONERISM"
+      "SILLY ___": [
+        "BILLY",
+        "GOOSE",
+        "PUTTY",
+        "STRING"
       ]
     }
   ]
