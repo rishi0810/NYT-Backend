@@ -1,10 +1,10 @@
 {
   "answer": [
-    "CRIBBAGE",
-    "EUCHRE",
-    "RUMMY",
-    "SOLITAIRE",
-    "SPIT"
+    "ANNOTATION",
+    "ASIDE",
+    "ASTERISK",
+    "COMMENT",
+    "FOOTNOTE"
   ],
-  "spangram": "LOSTINTHESHUFFLE"
+  "spangram": "MARGINALIA"
 }
