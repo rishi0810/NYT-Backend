@@ -1,35 +1,35 @@
 {
   "answer": [
     {
-      "GROUP": [
-        "BAND",
-        "PARTY",
-        "SQUAD",
-        "TEAM"
+      "FAIL TO INCLUDE": [
+        "MISS",
+        "OMIT",
+        "OVERLOOK",
+        "SKIP"
       ]
     },
     {
-      "MAGAZINES": [
-        "ESQUIRE",
-        "TIME",
-        "VARIETY",
-        "WIRED"
+      "THINGS THAT MAKE A CLACKING SOUND": [
+        "KNITTING NEEDLES",
+        "MAHJONG TILES",
+        "TAP SHOES",
+        "TYPEWRITER"
       ]
     },
     {
-      "SUPER MARIO ___ GAMES": [
-        "BROS.",
-        "GALAXY",
-        "KART",
-        "WORLD"
+      "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE": [
+        "GREAT MINDS",
+        "JINX",
+        "SAME",
+        "TWINS"
       ]
     },
     {
-      "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"": [
-        "LESSONS",
-        "RESEEDS",
-        "TAPIRS",
-        "WAYNE'S"
+      "ENDING IN LIQUORS": [
+        "FRYE",
+        "HOPSCOTCH",
+        "REDRUM",
+        "VIRGIN"
       ]
     }
   ]
